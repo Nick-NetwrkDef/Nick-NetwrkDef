@@ -12,7 +12,7 @@
 
 ## 👨‍💻 About me
 
-I'm a developer and the founder of Network Defender Security, where I work with small businesses on IT, cybersecurity and secure AI implementations.
+I'm a developer and the founder of NetworkDefender Security, where I work with small businesses on IT, cybersecurity and secure AI implementations.
 
 I'm particularly interested in AI, secure AI systems, networking and cybersecurity. I want to understand how AI agents work, how to build and secure the infrastructure they run on, and how AI can be applied to security monitoring and investigations. I use my own projects to explore these areas and put what I learn into practice.
 
