@@ -57,6 +57,6 @@ I document my homelab as I build it so others can follow the implementation and 
 
 ## 🔗 Find me
 
-- [Network Defender Security](https://networkdefendersecurity.com)
+- [NetworkDefender Security](https://networkdefendersecurity.com)
 - [Homelab architecture and roadmap](https://github.com/Nick-NetwrkDef/Homelab)
 - [OpenShell development environment](https://github.com/Nick-NetwrkDef/OpenShell_Config)
