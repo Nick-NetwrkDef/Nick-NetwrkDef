@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://networkdefendersecurity.com">🌐 Network Defender Security</a> ·
+  <a href="https://networkdefendersecurity.com">🌐 NetworkDefender Security</a> ·
   <a href="https://github.com/Nick-NetwrkDef/Homelab">🖥️ Homelab</a> ·
   <a href="https://github.com/Nick-NetwrkDef/OpenShell_Config">🤖 OpenShell</a>
 </p>
